@@ -163,6 +163,10 @@ URL (Rebuild by me): [Click Here!](https://coffeeshop.vanct.id.vn)
 ![Nginx](https://img.shields.io/badge/Nginx-009639?style=flat-square&logo=nginx&logoColor=white)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
 
+* **Project**:
+    - VanCt Official Page (Featured Project): [Click Here](https://vanct.id.vn)
+    - Coffee Shop Management System (Capstone Project - Redeploy): [Click Here](https://coffeeshop.vanct.id.vn)
+
 ---
 
 ## 🏗️ Infrastructure & Engineering
